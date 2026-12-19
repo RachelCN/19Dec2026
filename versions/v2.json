@@ -1,0 +1,56 @@
+{
+  "approve_below": 0.1,
+  "context_budget_tokens": 6000,
+  "decline_at": 0.6,
+  "description": "Adds velocity/geo tool, 30-day minimised history, structured-only case history, sanitiser, grounding verifier, hard rules, policy+precedent RAG, calibrated asymmetric thresholds, model router.",
+  "grounding_verifier": true,
+  "hard_rules": true,
+  "max_steps": 8,
+  "min_confidence": 0.1,
+  "name": "v2",
+  "policy_retrieval": true,
+  "prior_case_fields": [
+    "outcome",
+    "age_days",
+    "note"
+  ],
+  "retrieval": {
+    "policy_min_score": 5.0,
+    "precedent_min_score": 3.0,
+    "precedent_require_outcome_match": true,
+    "rel_cutoff": 0.6
+  },
+  "router": "policy",
+  "router_policy": {
+    "amount_high": 800,
+    "cascade_conf": 0.5,
+    "strong_rules": [
+      "GEO_MISMATCH",
+      "VELOCITY"
+    ]
+  },
+  "sanitize": true,
+  "temperature": {
+    "brief": 0.3,
+    "reasoning": 0.0
+  },
+  "tool_retries": 1,
+  "tool_timeout_s": 1.5,
+  "tools": [
+    "get_transaction_context",
+    "get_device_profile",
+    "get_merchant_risk",
+    "get_velocity_geo",
+    "get_prior_cases"
+  ],
+  "tx_fields": [
+    "ts",
+    "amount",
+    "merchant_id",
+    "country",
+    "card_present"
+  ],
+  "tx_max_rows": 10,
+  "tx_window_days": 30,
+  "use_notes_text": false
+}

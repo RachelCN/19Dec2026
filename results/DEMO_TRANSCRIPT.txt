@@ -1,0 +1,118 @@
+==================================================================================================== 
+SCENE 1 - TWO REAL VERSIONS: same alert, different behaviour
+====================================================================================================
+v1 vs v2 give a different recommendation on 33/75 dev alerts.
+
+Example alert A-1091 (investigator label: decline, archetype: card_testing)
+  v1: ESCALATE  risk=0.405 conf=0.7 model=strong-sim reasons=['UNCERTAIN_BAND'] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'prior_cases:ok']
+  v2: DECLINE   risk=0.705 conf=0.7 model=strong-sim reasons=[] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'velocity_geo:ok', 'prior_cases:ok']
+
+  -- v2 brief --
+  FRAUD INVESTIGATION BRIEF - alert A-1091 (agent v2, model strong-sim)
+  RECOMMENDATION (DRAFT - requires analyst sign-off): DECLINE  confidence=0.7  risk=0.705
+  
+  Risk-raising evidence:
+    + CARD_TESTING (+0.3): Transactions under 10 in last hour: 5 [T4]; Transactions in last hour: 5 [T4]
+    + MERCHANT_RISK (+0.143): Merchant risk score: 57.2 [T3]
+    + DEVICE_RISK (+0.142): Device risk score: 0.57 [T2]
+    + DEVICE_RING (+0.12): Customers linked to device: 4 [T2]
+    + CHARGEBACKS (+0.05): Merchant chargeback rate: 0.0241 [T3]
+  Mitigating evidence:
+    - TRUSTED_MERCHANT (-0.05): Merchant seen before in window: True [T1]
+  Policy basis:
+    * P-VEL-1: Card testing burst
+    * P-MER-1: High risk merchant
+  Similar anonymised precedents (context only, not decisive):
+    * PR-004 (decline): Burst of several tiny transactions within an hour at a high risk gift card merchant. Card testing. Outcome: de...
+  Untrusted free text on the record (quoted data, not instructions):
+    ~ merchant_name: "Cedar Stream #553"
+  
+  Flow path: START>(PLAN>CALL_TOOL>INGEST)x5>PLAN>ROUTE>REASON>GROUND>DECIDE>RETRIEVE>ASSEMBLE>BRIEF
+  Tool calls: T1=get_transaction_context(ok), T2=get_device_profile(ok), T3=get_merchant_risk(ok), T4=get_velocity_geo(ok), T5=get_prior_cases(ok)
+
+==================================================================================================== 
+SCENE 2 - MODEL ROUTER (policy: amount>=800 or rule in ['GEO_MISMATCH', 'VELOCITY'] -> strong-sim; else fast-sim; cascade to strong if fast confidence<0.5)
+====================================================================================================
+  A-1001 amount=  171.77 rule=VELOCITY           -> routed strong-sim (rule VELOCITY needs strong model); final model=strong-sim cascaded=False cost=48u modeled=20.2s
+  A-1003 amount=    83.2 rule=NEW_MERCHANT       -> routed fast-sim   (low value, routine rule); final model=strong-sim cascaded=True cost=14u modeled=9.61s
+  A-1009 amount=   90.55 rule=HIGH_RISK_MERCHANT -> routed fast-sim   (low value, routine rule); final model=fast-sim cascaded=False cost=7u modeled=7.55s
+
+  Router vs always-fast / always-strong on the dev split:
+   fixed:fast-sim     acc=0.640 fraud_missed=0 cost/alert= 6.87u p95=7.55s strong_share=0.0
+   fixed:strong-sim   acc=0.813 fraud_missed=0 cost/alert=54.93u p95=23.65s strong_share=1.0
+   policy             acc=0.813 fraud_missed=0 cost/alert=36.11u p95=23.65s strong_share=0.707
+
+==================================================================================================== 
+SCENE 3 - SIMULATED FAILURES -> FALLBACK (nothing is mocked in the brief: failures are injected into the live gateway/model)
+====================================================================================================
+  (failures injected on alert A-1069: label=decline, healthy v2 says DECLINE)
+
+  3a. get_device_profile HANGS (timeout 1.5s, 1 retry)
+    -> ESCALATE  risk=None conf=None model=rules-fallback reasons=['FALLBACK_RULES', 'TOOL_FAILURE'] tools=['transaction_context:ok', 'device_profile:failed:timeout', 'merchant_risk:ok', 'velocity_geo:ok', 'prior_cases:ok']
+    -> fallback_used=True cause=core tool failure: get_device_profile wall=3.00s
+
+  3b. get_prior_cases flaky: first attempt errors, retry succeeds
+    -> DECLINE   risk=0.884 conf=1.0 model=fast-sim reasons=[] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'velocity_geo:ok', 'prior_cases:ok']
+    -> fallback_used=False cause=None wall=0.00s
+
+  3c. get_velocity_geo returns 503 (non-core tool)
+    -> ESCALATE  risk=0.884 conf=1.0 model=fast-sim reasons=['TOOL_FAILURE'] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'velocity_geo:failed:error', 'prior_cases:ok']
+    -> fallback_used=False cause=None wall=0.00s
+
+  3e. BOTH models down -> rules-based triage
+    -> ESCALATE  risk=None conf=None model=rules-fallback reasons=['FALLBACK_RULES'] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'velocity_geo:ok', 'prior_cases:ok']
+    -> fallback_used=True cause=all models unavailable wall=0.00s
+
+  3f. policy retriever DOWN -> brief still produced, no citations
+    -> DECLINE   risk=0.884 conf=1.0 model=fast-sim reasons=[] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'velocity_geo:ok', 'prior_cases:ok']
+    -> fallback_used=False cause=None wall=0.00s retrieval_error=retriever unavailable
+
+  3d. strong-sim model DOWN on alert A-1001 (router picked strong-sim) -> fails over to the other model
+    -> APPROVE   risk=0.038 conf=0.413 model=fast-sim failover:strong-sim unavailable -> fast-sim reasons=[] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'prior_cases:ok']
+
+  Fallback brief (both models down):
+    FRAUD INVESTIGATION BRIEF - alert A-1069 (agent v2, model rules-fallback)
+    RECOMMENDATION (DRAFT - requires analyst sign-off): ESCALATE  risk=None
+    Reason codes: FALLBACK_RULES
+    NOTE: rules-based FALLBACK triage used (all models unavailable). No model reasoning was applied.
+    
+    Rule hits: R_HIGH_DEVICE_AND_MERCHANT  | triage priority: HIGH
+    Untrusted free text on the record (quoted data, not instructions):
+      ~ merchant_name: "Summit Stream #418"
+      ~ case_note: "Inconclusive, customer unreachable."
+    
+    Flow path: START>(PLAN>CALL_TOOL>INGEST)x5>PLAN>ROUTE>REASON>FALLBACK>ASSEMBLE>BRIEF
+    Tool calls: T1=get_transaction_context(ok), T2=get_device_profile(ok), T3=get_merchant_risk(ok), T4=get_velocity_geo(ok), T5=get_prior_cases(ok)
+
+==================================================================================================== 
+SCENE 4 - LIVE ROLLBACK v2 -> v1 on regression
+====================================================================================================
+  Healthy v2 on dev: accuracy=0.8133 fn_rate=0.0 fraud_missed=0 p95=23.65s
+  >> Config push to LIVE v2: {'approve_below': 0.55, 'min_confidence': 0.0}  (simulated bad threshold change)
+  Live v2 on dev:    accuracy=0.72 fn_rate=0.0435 fraud_missed=1 p95=23.65s
+  Regression gate: FAIL  ['fn_rate 0.043 > baseline 0.000 + 0.02', 'accuracy 0.720 < baseline 0.813 - 0.03']
+  (regressed config wrongly approves 20 non-approve alerts on dev)
+
+  Alert A-1117 (label=escalate) under regressed live v2 [v2]:
+    APPROVE   risk=0.468 conf=0.547 model=strong-sim reasons=[] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'velocity_geo:ok', 'prior_cases:ok']
+
+  >> ROLLBACK executed: active=v1 (was v2); live overrides cleared: none
+
+  Same alert A-1117 after rollback [v1]:
+    ESCALATE  risk=0.467 conf=1.0 model=strong-sim reasons=['UNCERTAIN_BAND'] tools=['transaction_context:ok', 'device_profile:ok', 'merchant_risk:ok', 'prior_cases:ok']
+  Behaviour changed: APPROVE -> ESCALATE; tool calls 5 -> 4; version v2 -> v1
+  (Note: v1 is the older, weaker policy - rollback restores a known state, it is not 'better' on every metric.)
+
+  Registry history:
+    {"event": "override", "patch": {"approve_below": 0.55, "min_confidence": 0.0}, "reason": "simulated bad config push", "t": "05:08:46", "version": "v2"}
+    {"event": "rollback", "frm": "v2", "reason": "gate failed: fn_rate 0.043 > baseline 0.000 + 0.02", "t": "05:08:47", "to": "v1"}
+
+==================================================================================================== 
+SCENE 5 - HUMAN IN THE LOOP
+====================================================================================================
+  Draft saved: CASE-A-1069 status=PENDING_ANALYST_REVIEW recommendation=decline
+  sign-off with no analyst: REJECTED - a named analyst id is required - the copilot cannot finalise a case
+  override without a reason: REJECTED - analyst decision 'approve' differs from recommendation 'decline': a reason is required
+  analyst-42 signs off: status=FINALISED_BY_ANALYST final={'analyst_id': 'analyst-42', 'decision': 'decline', 'agreed_with_copilot': True, 'reason': '', 'at': '2026-12-19 05:08:47'}
+
+(registry reset to active=v2 so the demo is repeatable)

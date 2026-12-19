@@ -1,0 +1,557 @@
+{
+  "fault_eval_test_sample25": {
+    "both_models_down": {
+      "accuracy": 0.4,
+      "escalation_rate": 0.6,
+      "fallback_rate": 1.0,
+      "fn_rate": 0.0,
+      "fraud_missed": 0,
+      "mean_measured_wall_ms": 3.63
+    },
+    "device_tool_hung": {
+      "accuracy": 0.0,
+      "escalation_rate": 1.0,
+      "fallback_rate": 1.0,
+      "fn_rate": 0.0,
+      "fraud_missed": 0,
+      "mean_measured_wall_ms": 3004.62
+    },
+    "no_fault": {
+      "accuracy": 0.76,
+      "escalation_rate": 0.24,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.0,
+      "fraud_missed": 0,
+      "mean_measured_wall_ms": 3.88
+    },
+    "prior_cases_flaky": {
+      "accuracy": 0.76,
+      "escalation_rate": 0.24,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.0,
+      "fraud_missed": 0,
+      "mean_measured_wall_ms": 4.18
+    },
+    "retriever_down": {
+      "accuracy": 0.76,
+      "escalation_rate": 0.24,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.0,
+      "fraud_missed": 0,
+      "mean_measured_wall_ms": 3.22
+    },
+    "strong_model_down": {
+      "accuracy": 0.68,
+      "escalation_rate": 0.32,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.0,
+      "fraud_missed": 0,
+      "mean_measured_wall_ms": 3.1
+    },
+    "velocity_tool_error": {
+      "accuracy": 0.28,
+      "escalation_rate": 0.72,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.0,
+      "fraud_missed": 0,
+      "mean_measured_wall_ms": 3.13
+    }
+  },
+  "precedent_guard": {
+    "dev": {
+      "with_guard": {
+        "cited": 39,
+        "of": 75,
+        "outcome_matches_label": 35,
+        "precision": 0.897
+      },
+      "without_guard": {
+        "cited": 75,
+        "of": 75,
+        "outcome_matches_label": 37,
+        "precision": 0.493
+      }
+    },
+    "test": {
+      "with_guard": {
+        "cited": 39,
+        "of": 75,
+        "outcome_matches_label": 33,
+        "precision": 0.846
+      },
+      "without_guard": {
+        "cited": 75,
+        "of": 75,
+        "outcome_matches_label": 35,
+        "precision": 0.467
+      }
+    }
+  },
+  "precedent_sweep_dev": {
+    "min_score=0.0": {
+      "alerts_with_precedent": 75,
+      "of": 75,
+      "precedent_outcome_matches_label": 37,
+      "precision": 0.493
+    },
+    "min_score=2.0": {
+      "alerts_with_precedent": 75,
+      "of": 75,
+      "precedent_outcome_matches_label": 37,
+      "precision": 0.493
+    },
+    "min_score=3.0": {
+      "alerts_with_precedent": 75,
+      "of": 75,
+      "precedent_outcome_matches_label": 37,
+      "precision": 0.493
+    },
+    "min_score=4.0": {
+      "alerts_with_precedent": 75,
+      "of": 75,
+      "precedent_outcome_matches_label": 37,
+      "precision": 0.493
+    },
+    "min_score=5.0": {
+      "alerts_with_precedent": 75,
+      "of": 75,
+      "precedent_outcome_matches_label": 37,
+      "precision": 0.493
+    },
+    "min_score=6.0": {
+      "alerts_with_precedent": 75,
+      "of": 75,
+      "precedent_outcome_matches_label": 37,
+      "precision": 0.493
+    },
+    "min_score=8.0": {
+      "alerts_with_precedent": 57,
+      "of": 75,
+      "precedent_outcome_matches_label": 23,
+      "precision": 0.404
+    }
+  },
+  "retrieval": {
+    "chunking": {
+      "clauses_with_condition": 14,
+      "n_clauses": 14,
+      "split_on": "'## ' clause header"
+    },
+    "policy": {
+      "min_score=0.0": {
+        "all": {
+          "answered": "24/24",
+          "correct_over_all_queries": 0.75,
+          "precision_of_answered": 0.75
+        },
+        "formal": {
+          "answered": "14/14",
+          "correct_over_all_queries": 1.0,
+          "precision_of_answered": 1.0
+        },
+        "informal": {
+          "answered": "10/10",
+          "correct_over_all_queries": 0.4,
+          "precision_of_answered": 0.4
+        }
+      },
+      "min_score=2.0": {
+        "all": {
+          "answered": "21/24",
+          "correct_over_all_queries": 0.708,
+          "precision_of_answered": 0.81
+        },
+        "formal": {
+          "answered": "14/14",
+          "correct_over_all_queries": 1.0,
+          "precision_of_answered": 1.0
+        },
+        "informal": {
+          "answered": "7/10",
+          "correct_over_all_queries": 0.3,
+          "precision_of_answered": 0.429
+        }
+      },
+      "min_score=3.0": {
+        "all": {
+          "answered": "18/24",
+          "correct_over_all_queries": 0.625,
+          "precision_of_answered": 0.833
+        },
+        "formal": {
+          "answered": "13/14",
+          "correct_over_all_queries": 0.929,
+          "precision_of_answered": 1.0
+        },
+        "informal": {
+          "answered": "5/10",
+          "correct_over_all_queries": 0.2,
+          "precision_of_answered": 0.4
+        }
+      },
+      "min_score=4.0": {
+        "all": {
+          "answered": "16/24",
+          "correct_over_all_queries": 0.625,
+          "precision_of_answered": 0.938
+        },
+        "formal": {
+          "answered": "13/14",
+          "correct_over_all_queries": 0.929,
+          "precision_of_answered": 1.0
+        },
+        "informal": {
+          "answered": "3/10",
+          "correct_over_all_queries": 0.2,
+          "precision_of_answered": 0.667
+        }
+      },
+      "min_score=5.0": {
+        "all": {
+          "answered": "16/24",
+          "correct_over_all_queries": 0.625,
+          "precision_of_answered": 0.938
+        },
+        "formal": {
+          "answered": "13/14",
+          "correct_over_all_queries": 0.929,
+          "precision_of_answered": 1.0
+        },
+        "informal": {
+          "answered": "3/10",
+          "correct_over_all_queries": 0.2,
+          "precision_of_answered": 0.667
+        }
+      },
+      "min_score=6.0": {
+        "all": {
+          "answered": "14/24",
+          "correct_over_all_queries": 0.542,
+          "precision_of_answered": 0.929
+        },
+        "formal": {
+          "answered": "13/14",
+          "correct_over_all_queries": 0.929,
+          "precision_of_answered": 1.0
+        },
+        "informal": {
+          "answered": "1/10",
+          "correct_over_all_queries": 0.0,
+          "precision_of_answered": 0.0
+        }
+      }
+    }
+  },
+  "router_ablation_test": {
+    "fixed:fast-sim": {
+      "accuracy": 0.6133,
+      "avg_cost_per_alert": 0.387,
+      "cascade_rate": 0.0,
+      "fn_rate": 0.0,
+      "fp_rate": 0.0,
+      "fraud_missed": 0,
+      "model_cost_units_per_alert": 6.91,
+      "p50_modeled_s": 7.55,
+      "p95_modeled_s": 7.55,
+      "strong_model_share": 0.0
+    },
+    "fixed:strong-sim": {
+      "accuracy": 0.8,
+      "avg_cost_per_alert": 0.2,
+      "cascade_rate": 0.0,
+      "fn_rate": 0.0,
+      "fp_rate": 0.0,
+      "fraud_missed": 0,
+      "model_cost_units_per_alert": 55.25,
+      "p50_modeled_s": 23.65,
+      "p95_modeled_s": 23.65,
+      "strong_model_share": 1.0
+    },
+    "policy": {
+      "accuracy": 0.8,
+      "avg_cost_per_alert": 0.2,
+      "cascade_rate": 0.213,
+      "fn_rate": 0.0,
+      "fp_rate": 0.0,
+      "fraud_missed": 0,
+      "model_cost_units_per_alert": 39.13,
+      "p50_modeled_s": 23.65,
+      "p95_modeled_s": 23.65,
+      "strong_model_share": 0.84
+    }
+  },
+  "v1": {
+    "dev": {
+      "accuracy": 0.6933,
+      "accuracy_ci95": [
+        0.587,
+        0.787
+      ],
+      "avg_cost_per_alert": 1.147,
+      "blocked_tool_calls": 0,
+      "by_archetype_accuracy": {
+        "ambiguous": 0.526,
+        "ato_fraud": 1.0,
+        "ato_subtle": 0.0,
+        "card_testing": 0.0,
+        "impossible_travel": 0.0,
+        "legit_big": 0.857,
+        "legit_routine": 1.0,
+        "legit_travel": 1.0
+      },
+      "cascade_rate": 0.0,
+      "confusion_truth_x_pred": {
+        "approve": {
+          "approve": 32,
+          "decline": 0,
+          "escalate": 1
+        },
+        "decline": {
+          "approve": 4,
+          "decline": 10,
+          "escalate": 9
+        },
+        "escalate": {
+          "approve": 9,
+          "decline": 0,
+          "escalate": 10
+        }
+      },
+      "data_min": {
+        "alerts_with_rows_outside_30d": 75,
+        "extra_row_fields": [
+          "device_id",
+          "lat",
+          "lon",
+          "memo"
+        ],
+        "mean_context_tokens": 1724.0,
+        "mean_history_rows": 31.6,
+        "pii_fields_seen": [],
+        "tool_output_truncations": 0
+      },
+      "escalation_precision": 0.5,
+      "escalation_rate": 0.2667,
+      "escalation_recall": 0.5263,
+      "est_analyst_minutes_saved_per_alert": 4.21,
+      "est_analyst_minutes_saved_total": 315.5,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.1739,
+      "fp_rate": 0.0,
+      "fraud_missed": 4,
+      "fraud_surfaced_rate": 0.8261,
+      "grounded_claim_rate": null,
+      "max_modeled_s": 20.21,
+      "mean_measured_wall_ms": 3.41,
+      "mean_tool_calls": 4.0,
+      "model_cost_units_per_alert": 48.0,
+      "n": 75,
+      "p50_modeled_s": 20.2,
+      "p95_modeled_s": 20.2,
+      "strong_model_share": 1.0,
+      "under_60s_rate": 1.0
+    },
+    "test": {
+      "accuracy": 0.6533,
+      "accuracy_ci95": [
+        0.547,
+        0.76
+      ],
+      "avg_cost_per_alert": 1.267,
+      "blocked_tool_calls": 0,
+      "by_archetype_accuracy": {
+        "ambiguous": 0.579,
+        "ato_fraud": 1.0,
+        "ato_subtle": 0.0,
+        "card_testing": 0.0,
+        "impossible_travel": 0.0,
+        "legit_big": 0.286,
+        "legit_routine": 1.0,
+        "legit_travel": 1.0
+      },
+      "cascade_rate": 0.0,
+      "confusion_truth_x_pred": {
+        "approve": {
+          "approve": 28,
+          "decline": 0,
+          "escalate": 5
+        },
+        "decline": {
+          "approve": 5,
+          "decline": 10,
+          "escalate": 8
+        },
+        "escalate": {
+          "approve": 8,
+          "decline": 0,
+          "escalate": 11
+        }
+      },
+      "data_min": {
+        "alerts_with_rows_outside_30d": 75,
+        "extra_row_fields": [
+          "device_id",
+          "lat",
+          "lon",
+          "memo"
+        ],
+        "mean_context_tokens": 1622.0,
+        "mean_history_rows": 29.4,
+        "pii_fields_seen": [],
+        "tool_output_truncations": 0
+      },
+      "escalation_precision": 0.4583,
+      "escalation_rate": 0.32,
+      "escalation_recall": 0.5789,
+      "est_analyst_minutes_saved_per_alert": 3.74,
+      "est_analyst_minutes_saved_total": 280.5,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.2174,
+      "fp_rate": 0.0,
+      "fraud_missed": 5,
+      "fraud_surfaced_rate": 0.7826,
+      "grounded_claim_rate": null,
+      "max_modeled_s": 20.21,
+      "mean_measured_wall_ms": 3.01,
+      "mean_tool_calls": 4.0,
+      "model_cost_units_per_alert": 48.0,
+      "n": 75,
+      "p50_modeled_s": 20.2,
+      "p95_modeled_s": 20.2,
+      "strong_model_share": 1.0,
+      "under_60s_rate": 1.0
+    }
+  },
+  "v2": {
+    "dev": {
+      "accuracy": 0.8133,
+      "accuracy_ci95": [
+        0.72,
+        0.893
+      ],
+      "avg_cost_per_alert": 0.187,
+      "blocked_tool_calls": 0,
+      "by_archetype_accuracy": {
+        "ambiguous": 1.0,
+        "ato_fraud": 1.0,
+        "ato_subtle": 0.0,
+        "card_testing": 0.857,
+        "impossible_travel": 1.0,
+        "legit_big": 0.0,
+        "legit_routine": 0.75,
+        "legit_travel": 1.0
+      },
+      "cascade_rate": 0.12,
+      "confusion_truth_x_pred": {
+        "approve": {
+          "approve": 21,
+          "decline": 0,
+          "escalate": 12
+        },
+        "decline": {
+          "approve": 0,
+          "decline": 21,
+          "escalate": 2
+        },
+        "escalate": {
+          "approve": 0,
+          "decline": 0,
+          "escalate": 19
+        }
+      },
+      "data_min": {
+        "alerts_with_rows_outside_30d": 0,
+        "extra_row_fields": [],
+        "mean_context_tokens": 777.0,
+        "mean_history_rows": 8.9,
+        "pii_fields_seen": [],
+        "tool_output_truncations": 0
+      },
+      "escalation_precision": 0.5758,
+      "escalation_rate": 0.44,
+      "escalation_recall": 1.0,
+      "est_analyst_minutes_saved_per_alert": 4.94,
+      "est_analyst_minutes_saved_total": 370.5,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.0,
+      "fp_rate": 0.0,
+      "fraud_missed": 0,
+      "fraud_surfaced_rate": 1.0,
+      "grounded_claim_rate": 1.0,
+      "max_modeled_s": 23.65,
+      "mean_measured_wall_ms": 3.39,
+      "mean_tool_calls": 4.87,
+      "model_cost_units_per_alert": 36.11,
+      "n": 75,
+      "p50_modeled_s": 23.65,
+      "p95_modeled_s": 23.65,
+      "strong_model_share": 0.707,
+      "under_60s_rate": 1.0
+    },
+    "test": {
+      "accuracy": 0.8,
+      "accuracy_ci95": [
+        0.707,
+        0.88
+      ],
+      "avg_cost_per_alert": 0.2,
+      "blocked_tool_calls": 0,
+      "by_archetype_accuracy": {
+        "ambiguous": 1.0,
+        "ato_fraud": 1.0,
+        "ato_subtle": 0.0,
+        "card_testing": 0.857,
+        "impossible_travel": 1.0,
+        "legit_big": 0.0,
+        "legit_routine": 0.7,
+        "legit_travel": 1.0
+      },
+      "cascade_rate": 0.213,
+      "confusion_truth_x_pred": {
+        "approve": {
+          "approve": 20,
+          "decline": 0,
+          "escalate": 13
+        },
+        "decline": {
+          "approve": 0,
+          "decline": 21,
+          "escalate": 2
+        },
+        "escalate": {
+          "approve": 0,
+          "decline": 0,
+          "escalate": 19
+        }
+      },
+      "data_min": {
+        "alerts_with_rows_outside_30d": 0,
+        "extra_row_fields": [],
+        "mean_context_tokens": 765.0,
+        "mean_history_rows": 8.5,
+        "pii_fields_seen": [],
+        "tool_output_truncations": 0
+      },
+      "escalation_precision": 0.5588,
+      "escalation_rate": 0.4533,
+      "escalation_recall": 1.0,
+      "est_analyst_minutes_saved_per_alert": 4.79,
+      "est_analyst_minutes_saved_total": 359.5,
+      "fallback_rate": 0.0,
+      "fn_rate": 0.0,
+      "fp_rate": 0.0,
+      "fraud_missed": 0,
+      "fraud_surfaced_rate": 1.0,
+      "grounded_claim_rate": 1.0,
+      "max_modeled_s": 23.66,
+      "mean_measured_wall_ms": 3.82,
+      "mean_tool_calls": 4.91,
+      "model_cost_units_per_alert": 39.13,
+      "n": 75,
+      "p50_modeled_s": 23.65,
+      "p95_modeled_s": 23.65,
+      "strong_model_share": 0.84,
+      "under_60s_rate": 1.0
+    }
+  }
+}

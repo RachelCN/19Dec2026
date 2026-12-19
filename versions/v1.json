@@ -1,0 +1,59 @@
+{
+  "approve_below": 0.3,
+  "context_budget_tokens": 8000,
+  "decline_at": 0.65,
+  "description": "Baseline: 4 tools, 90-day history, raw free-text notes feed the score, flat thresholds, no grounding check, no retrieval, always strong-sim.",
+  "grounding_verifier": false,
+  "hard_rules": false,
+  "max_steps": 6,
+  "min_confidence": 0.0,
+  "name": "v1",
+  "policy_retrieval": false,
+  "prior_case_fields": [
+    "outcome",
+    "age_days",
+    "note"
+  ],
+  "retrieval": {
+    "policy_min_score": 5.0,
+    "precedent_min_score": 3.0,
+    "precedent_require_outcome_match": false,
+    "rel_cutoff": 0.6
+  },
+  "router": "fixed:strong-sim",
+  "router_policy": {
+    "amount_high": 800,
+    "cascade_conf": 0.5,
+    "strong_rules": [
+      "GEO_MISMATCH",
+      "VELOCITY"
+    ]
+  },
+  "sanitize": false,
+  "temperature": {
+    "brief": 0.3,
+    "reasoning": 0.0
+  },
+  "tool_retries": 0,
+  "tool_timeout_s": 1.5,
+  "tools": [
+    "get_transaction_context",
+    "get_device_profile",
+    "get_merchant_risk",
+    "get_prior_cases"
+  ],
+  "tx_fields": [
+    "ts",
+    "amount",
+    "merchant_id",
+    "country",
+    "device_id",
+    "lat",
+    "lon",
+    "card_present",
+    "memo"
+  ],
+  "tx_max_rows": 200,
+  "tx_window_days": 90,
+  "use_notes_text": true
+}

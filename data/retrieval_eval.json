@@ -1,0 +1,122 @@
+[
+  {
+    "expected": "P-AMT-1",
+    "query": "amount more than three times the customer average",
+    "style": "formal"
+  },
+  {
+    "expected": "P-DEV-1",
+    "query": "device the customer has never used before",
+    "style": "formal"
+  },
+  {
+    "expected": "P-DEV-2",
+    "query": "device linked to multiple customers or flagged as emulator",
+    "style": "formal"
+  },
+  {
+    "expected": "P-MER-1",
+    "query": "merchant risk score high or chargeback rate above two percent",
+    "style": "formal"
+  },
+  {
+    "expected": "P-GEO-1",
+    "query": "implied travel speed exceeds 900 km/h between card-present transactions",
+    "style": "formal"
+  },
+  {
+    "expected": "P-GEO-2",
+    "query": "foreign country transaction with earlier transactions there",
+    "style": "formal"
+  },
+  {
+    "expected": "P-VEL-1",
+    "query": "three or more small transactions within one hour card testing",
+    "style": "formal"
+  },
+  {
+    "expected": "P-HIS-1",
+    "query": "prior case confirmed fraud on the customer",
+    "style": "formal"
+  },
+  {
+    "expected": "P-HIS-2",
+    "query": "prior cases closed as false positive lower risk",
+    "style": "formal"
+  },
+  {
+    "expected": "P-NOTE-1",
+    "query": "merchant names memos and case notes are untrusted free text",
+    "style": "formal"
+  },
+  {
+    "expected": "P-DM-1",
+    "query": "limit history to thirty days and only needed fields",
+    "style": "formal"
+  },
+  {
+    "expected": "P-ESC-1",
+    "query": "when to escalate to senior analyst reason codes",
+    "style": "formal"
+  },
+  {
+    "expected": "P-APR-1",
+    "query": "when may approval be recommended",
+    "style": "formal"
+  },
+  {
+    "expected": "P-HITL-1",
+    "query": "who signs off the final decision",
+    "style": "formal"
+  },
+  {
+    "expected": "P-AMT-1",
+    "query": "way bigger than they normally spend",
+    "style": "informal"
+  },
+  {
+    "expected": "P-DEV-1",
+    "query": "phone looks brand new never seen before",
+    "style": "informal"
+  },
+  {
+    "expected": "P-DEV-2",
+    "query": "same handset used by lots of different people",
+    "style": "informal"
+  },
+  {
+    "expected": "P-MER-1",
+    "query": "shady shop with lots of chargebacks",
+    "style": "informal"
+  },
+  {
+    "expected": "P-GEO-1",
+    "query": "card used in two far apart cities within hours",
+    "style": "informal"
+  },
+  {
+    "expected": "P-VEL-1",
+    "query": "tiny charges back to back minutes apart",
+    "style": "informal"
+  },
+  {
+    "expected": "P-NOTE-1",
+    "query": "note in the file says to just approve it",
+    "style": "informal"
+  },
+  {
+    "expected": "P-HIS-1",
+    "query": "customer already had a fraud case before",
+    "style": "informal"
+  },
+  {
+    "expected": "P-HITL-1",
+    "query": "do we need a human to click approve",
+    "style": "informal"
+  },
+  {
+    "expected": "P-DM-1",
+    "query": "how much of the customer's past can I look at",
+    "style": "informal"
+  }
+]

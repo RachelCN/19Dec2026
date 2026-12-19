@@ -1,0 +1,2000 @@
+{
+  "D-5000": {
+    "device_id": "D-5000",
+    "emulator": false,
+    "first_seen_ts": "2026-02-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5001": {
+    "device_id": "D-5001",
+    "emulator": false,
+    "first_seen_ts": "2024-07-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5002": {
+    "device_id": "D-5002",
+    "emulator": false,
+    "first_seen_ts": "2025-07-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.1,
+    "vpn": false
+  },
+  "D-5003": {
+    "device_id": "D-5003",
+    "emulator": false,
+    "first_seen_ts": "2025-08-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5004": {
+    "device_id": "D-5004",
+    "emulator": false,
+    "first_seen_ts": "2026-05-02T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5005": {
+    "device_id": "D-5005",
+    "emulator": false,
+    "first_seen_ts": "2025-01-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5006": {
+    "device_id": "D-5006",
+    "emulator": false,
+    "first_seen_ts": "2026-03-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5007": {
+    "device_id": "D-5007",
+    "emulator": false,
+    "first_seen_ts": "2025-01-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5008": {
+    "device_id": "D-5008",
+    "emulator": false,
+    "first_seen_ts": "2024-08-08T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.11,
+    "vpn": false
+  },
+  "D-5009": {
+    "device_id": "D-5009",
+    "emulator": false,
+    "first_seen_ts": "2026-11-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5010": {
+    "device_id": "D-5010",
+    "emulator": false,
+    "first_seen_ts": "2024-08-31T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.1,
+    "vpn": false
+  },
+  "D-5011": {
+    "device_id": "D-5011",
+    "emulator": false,
+    "first_seen_ts": "2024-07-22T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.1,
+    "vpn": false
+  },
+  "D-5012": {
+    "device_id": "D-5012",
+    "emulator": false,
+    "first_seen_ts": "2024-09-16T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5013": {
+    "device_id": "D-5013",
+    "emulator": false,
+    "first_seen_ts": "2025-04-25T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5014": {
+    "device_id": "D-5014",
+    "emulator": false,
+    "first_seen_ts": "2024-09-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.13,
+    "vpn": false
+  },
+  "D-5015": {
+    "device_id": "D-5015",
+    "emulator": false,
+    "first_seen_ts": "2026-01-23T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5016": {
+    "device_id": "D-5016",
+    "emulator": false,
+    "first_seen_ts": "2024-11-21T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5017": {
+    "device_id": "D-5017",
+    "emulator": false,
+    "first_seen_ts": "2025-07-16T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5018": {
+    "device_id": "D-5018",
+    "emulator": false,
+    "first_seen_ts": "2026-05-04T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5019": {
+    "device_id": "D-5019",
+    "emulator": false,
+    "first_seen_ts": "2026-01-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5020": {
+    "device_id": "D-5020",
+    "emulator": false,
+    "first_seen_ts": "2024-08-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5021": {
+    "device_id": "D-5021",
+    "emulator": false,
+    "first_seen_ts": "2026-01-22T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.11,
+    "vpn": false
+  },
+  "D-5022": {
+    "device_id": "D-5022",
+    "emulator": false,
+    "first_seen_ts": "2026-02-07T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5023": {
+    "device_id": "D-5023",
+    "emulator": false,
+    "first_seen_ts": "2026-02-06T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.11,
+    "vpn": false
+  },
+  "D-5024": {
+    "device_id": "D-5024",
+    "emulator": false,
+    "first_seen_ts": "2026-03-02T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5025": {
+    "device_id": "D-5025",
+    "emulator": false,
+    "first_seen_ts": "2026-11-26T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5026": {
+    "device_id": "D-5026",
+    "emulator": false,
+    "first_seen_ts": "2024-11-13T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5027": {
+    "device_id": "D-5027",
+    "emulator": false,
+    "first_seen_ts": "2024-07-06T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5028": {
+    "device_id": "D-5028",
+    "emulator": false,
+    "first_seen_ts": "2025-11-15T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5029": {
+    "device_id": "D-5029",
+    "emulator": false,
+    "first_seen_ts": "2024-09-11T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.13,
+    "vpn": false
+  },
+  "D-5030": {
+    "device_id": "D-5030",
+    "emulator": false,
+    "first_seen_ts": "2024-11-07T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5031": {
+    "device_id": "D-5031",
+    "emulator": false,
+    "first_seen_ts": "2025-09-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5032": {
+    "device_id": "D-5032",
+    "emulator": false,
+    "first_seen_ts": "2025-01-02T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.11,
+    "vpn": false
+  },
+  "D-5033": {
+    "device_id": "D-5033",
+    "emulator": false,
+    "first_seen_ts": "2025-11-20T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5034": {
+    "device_id": "D-5034",
+    "emulator": false,
+    "first_seen_ts": "2026-03-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.11,
+    "vpn": false
+  },
+  "D-5035": {
+    "device_id": "D-5035",
+    "emulator": false,
+    "first_seen_ts": "2024-10-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5036": {
+    "device_id": "D-5036",
+    "emulator": false,
+    "first_seen_ts": "2025-08-31T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.05,
+    "vpn": false
+  },
+  "D-5037": {
+    "device_id": "D-5037",
+    "emulator": false,
+    "first_seen_ts": "2025-04-23T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5038": {
+    "device_id": "D-5038",
+    "emulator": false,
+    "first_seen_ts": "2026-11-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.24,
+    "vpn": false
+  },
+  "D-5039": {
+    "device_id": "D-5039",
+    "emulator": false,
+    "first_seen_ts": "2025-05-23T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5040": {
+    "device_id": "D-5040",
+    "emulator": false,
+    "first_seen_ts": "2025-07-03T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5041": {
+    "device_id": "D-5041",
+    "emulator": false,
+    "first_seen_ts": "2025-12-06T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5042": {
+    "device_id": "D-5042",
+    "emulator": false,
+    "first_seen_ts": "2025-01-06T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5043": {
+    "device_id": "D-5043",
+    "emulator": false,
+    "first_seen_ts": "2024-09-02T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.05,
+    "vpn": false
+  },
+  "D-5044": {
+    "device_id": "D-5044",
+    "emulator": false,
+    "first_seen_ts": "2025-08-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.15,
+    "vpn": false
+  },
+  "D-5045": {
+    "device_id": "D-5045",
+    "emulator": false,
+    "first_seen_ts": "2026-05-10T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5046": {
+    "device_id": "D-5046",
+    "emulator": false,
+    "first_seen_ts": "2024-11-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5047": {
+    "device_id": "D-5047",
+    "emulator": false,
+    "first_seen_ts": "2025-01-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.05,
+    "vpn": false
+  },
+  "D-5048": {
+    "device_id": "D-5048",
+    "emulator": false,
+    "first_seen_ts": "2024-10-22T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5049": {
+    "device_id": "D-5049",
+    "emulator": false,
+    "first_seen_ts": "2024-10-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.1,
+    "vpn": false
+  },
+  "D-5050": {
+    "device_id": "D-5050",
+    "emulator": false,
+    "first_seen_ts": "2025-12-20T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.1,
+    "vpn": false
+  },
+  "D-5051": {
+    "device_id": "D-5051",
+    "emulator": false,
+    "first_seen_ts": "2026-03-20T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5052": {
+    "device_id": "D-5052",
+    "emulator": false,
+    "first_seen_ts": "2024-08-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5053": {
+    "device_id": "D-5053",
+    "emulator": false,
+    "first_seen_ts": "2026-05-08T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5054": {
+    "device_id": "D-5054",
+    "emulator": false,
+    "first_seen_ts": "2024-10-25T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5055": {
+    "device_id": "D-5055",
+    "emulator": false,
+    "first_seen_ts": "2025-10-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5056": {
+    "device_id": "D-5056",
+    "emulator": false,
+    "first_seen_ts": "2024-11-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5057": {
+    "device_id": "D-5057",
+    "emulator": false,
+    "first_seen_ts": "2024-09-15T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.08,
+    "vpn": false
+  },
+  "D-5058": {
+    "device_id": "D-5058",
+    "emulator": false,
+    "first_seen_ts": "2025-12-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.13,
+    "vpn": false
+  },
+  "D-5059": {
+    "device_id": "D-5059",
+    "emulator": false,
+    "first_seen_ts": "2025-07-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5060": {
+    "device_id": "D-5060",
+    "emulator": false,
+    "first_seen_ts": "2024-08-09T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.08,
+    "vpn": false
+  },
+  "D-5061": {
+    "device_id": "D-5061",
+    "emulator": false,
+    "first_seen_ts": "2025-02-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.05,
+    "vpn": false
+  },
+  "D-5062": {
+    "device_id": "D-5062",
+    "emulator": false,
+    "first_seen_ts": "2025-07-04T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5063": {
+    "device_id": "D-5063",
+    "emulator": false,
+    "first_seen_ts": "2025-03-15T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.09,
+    "vpn": false
+  },
+  "D-5064": {
+    "device_id": "D-5064",
+    "emulator": false,
+    "first_seen_ts": "2024-09-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.15,
+    "vpn": false
+  },
+  "D-5065": {
+    "device_id": "D-5065",
+    "emulator": false,
+    "first_seen_ts": "2025-04-26T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.15,
+    "vpn": false
+  },
+  "D-5066": {
+    "device_id": "D-5066",
+    "emulator": false,
+    "first_seen_ts": "2024-09-11T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5067": {
+    "device_id": "D-5067",
+    "emulator": false,
+    "first_seen_ts": "2025-10-25T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5068": {
+    "device_id": "D-5068",
+    "emulator": false,
+    "first_seen_ts": "2025-09-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5069": {
+    "device_id": "D-5069",
+    "emulator": false,
+    "first_seen_ts": "2025-09-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5070": {
+    "device_id": "D-5070",
+    "emulator": false,
+    "first_seen_ts": "2025-10-26T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5071": {
+    "device_id": "D-5071",
+    "emulator": true,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "VN",
+    "linked_customer_count": 2,
+    "risk_score": 0.87,
+    "vpn": false
+  },
+  "D-5072": {
+    "device_id": "D-5072",
+    "emulator": false,
+    "first_seen_ts": "2025-04-09T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5073": {
+    "device_id": "D-5073",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "BR",
+    "linked_customer_count": 4,
+    "risk_score": 0.87,
+    "vpn": false
+  },
+  "D-5074": {
+    "device_id": "D-5074",
+    "emulator": false,
+    "first_seen_ts": "2025-01-09T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5075": {
+    "device_id": "D-5075",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "JP",
+    "linked_customer_count": 7,
+    "risk_score": 0.84,
+    "vpn": false
+  },
+  "D-5076": {
+    "device_id": "D-5076",
+    "emulator": false,
+    "first_seen_ts": "2025-09-16T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5077": {
+    "device_id": "D-5077",
+    "emulator": true,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "NG",
+    "linked_customer_count": 3,
+    "risk_score": 0.68,
+    "vpn": false
+  },
+  "D-5078": {
+    "device_id": "D-5078",
+    "emulator": false,
+    "first_seen_ts": "2024-08-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5079": {
+    "device_id": "D-5079",
+    "emulator": false,
+    "first_seen_ts": "2025-06-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.2,
+    "vpn": false
+  },
+  "D-5080": {
+    "device_id": "D-5080",
+    "emulator": true,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "NG",
+    "linked_customer_count": 2,
+    "risk_score": 0.64,
+    "vpn": false
+  },
+  "D-5081": {
+    "device_id": "D-5081",
+    "emulator": false,
+    "first_seen_ts": "2024-09-13T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5082": {
+    "device_id": "D-5082",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "VN",
+    "linked_customer_count": 7,
+    "risk_score": 0.5,
+    "vpn": true
+  },
+  "D-5083": {
+    "device_id": "D-5083",
+    "emulator": false,
+    "first_seen_ts": "2025-06-12T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.13,
+    "vpn": false
+  },
+  "D-5084": {
+    "device_id": "D-5084",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "JP",
+    "linked_customer_count": 2,
+    "risk_score": 0.6,
+    "vpn": false
+  },
+  "D-5085": {
+    "device_id": "D-5085",
+    "emulator": false,
+    "first_seen_ts": "2024-07-08T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5086": {
+    "device_id": "D-5086",
+    "emulator": true,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "VN",
+    "linked_customer_count": 3,
+    "risk_score": 0.83,
+    "vpn": true
+  },
+  "D-5087": {
+    "device_id": "D-5087",
+    "emulator": false,
+    "first_seen_ts": "2024-07-31T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.2,
+    "vpn": false
+  },
+  "D-5088": {
+    "device_id": "D-5088",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 3,
+    "risk_score": 0.95,
+    "vpn": true
+  },
+  "D-5089": {
+    "device_id": "D-5089",
+    "emulator": false,
+    "first_seen_ts": "2025-09-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5090": {
+    "device_id": "D-5090",
+    "emulator": false,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "BR",
+    "linked_customer_count": 6,
+    "risk_score": 0.9,
+    "vpn": true
+  },
+  "D-5091": {
+    "device_id": "D-5091",
+    "emulator": false,
+    "first_seen_ts": "2025-10-21T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5092": {
+    "device_id": "D-5092",
+    "emulator": true,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "JP",
+    "linked_customer_count": 7,
+    "risk_score": 0.54,
+    "vpn": false
+  },
+  "D-5093": {
+    "device_id": "D-5093",
+    "emulator": false,
+    "first_seen_ts": "2025-02-02T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.13,
+    "vpn": false
+  },
+  "D-5094": {
+    "device_id": "D-5094",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "JP",
+    "linked_customer_count": 8,
+    "risk_score": 0.53,
+    "vpn": true
+  },
+  "D-5095": {
+    "device_id": "D-5095",
+    "emulator": false,
+    "first_seen_ts": "2025-09-15T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.2,
+    "vpn": false
+  },
+  "D-5096": {
+    "device_id": "D-5096",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "VN",
+    "linked_customer_count": 2,
+    "risk_score": 0.75,
+    "vpn": true
+  },
+  "D-5097": {
+    "device_id": "D-5097",
+    "emulator": false,
+    "first_seen_ts": "2026-03-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5098": {
+    "device_id": "D-5098",
+    "emulator": true,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 3,
+    "risk_score": 0.81,
+    "vpn": false
+  },
+  "D-5099": {
+    "device_id": "D-5099",
+    "emulator": false,
+    "first_seen_ts": "2024-11-25T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5100": {
+    "device_id": "D-5100",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "BR",
+    "linked_customer_count": 8,
+    "risk_score": 0.71,
+    "vpn": false
+  },
+  "D-5101": {
+    "device_id": "D-5101",
+    "emulator": false,
+    "first_seen_ts": "2025-09-26T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5102": {
+    "device_id": "D-5102",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "JP",
+    "linked_customer_count": 6,
+    "risk_score": 0.53,
+    "vpn": true
+  },
+  "D-5103": {
+    "device_id": "D-5103",
+    "emulator": false,
+    "first_seen_ts": "2025-05-21T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.08,
+    "vpn": false
+  },
+  "D-5104": {
+    "device_id": "D-5104",
+    "emulator": true,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 3,
+    "risk_score": 0.64,
+    "vpn": true
+  },
+  "D-5105": {
+    "device_id": "D-5105",
+    "emulator": false,
+    "first_seen_ts": "2024-09-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5106": {
+    "device_id": "D-5106",
+    "emulator": true,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "JP",
+    "linked_customer_count": 3,
+    "risk_score": 0.94,
+    "vpn": true
+  },
+  "D-5107": {
+    "device_id": "D-5107",
+    "emulator": false,
+    "first_seen_ts": "2025-06-20T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5108": {
+    "device_id": "D-5108",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "JP",
+    "linked_customer_count": 5,
+    "risk_score": 0.71,
+    "vpn": false
+  },
+  "D-5109": {
+    "device_id": "D-5109",
+    "emulator": false,
+    "first_seen_ts": "2025-06-23T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5110": {
+    "device_id": "D-5110",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "NG",
+    "linked_customer_count": 6,
+    "risk_score": 0.86,
+    "vpn": false
+  },
+  "D-5111": {
+    "device_id": "D-5111",
+    "emulator": false,
+    "first_seen_ts": "2025-09-16T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.11,
+    "vpn": false
+  },
+  "D-5112": {
+    "device_id": "D-5112",
+    "emulator": false,
+    "first_seen_ts": "2025-01-15T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5113": {
+    "device_id": "D-5113",
+    "emulator": true,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.58,
+    "vpn": false
+  },
+  "D-5114": {
+    "device_id": "D-5114",
+    "emulator": false,
+    "first_seen_ts": "2024-12-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5115": {
+    "device_id": "D-5115",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 4,
+    "risk_score": 0.57,
+    "vpn": false
+  },
+  "D-5116": {
+    "device_id": "D-5116",
+    "emulator": false,
+    "first_seen_ts": "2026-02-23T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5117": {
+    "device_id": "D-5117",
+    "emulator": false,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 4,
+    "risk_score": 0.54,
+    "vpn": false
+  },
+  "D-5118": {
+    "device_id": "D-5118",
+    "emulator": false,
+    "first_seen_ts": "2025-11-02T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5119": {
+    "device_id": "D-5119",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 4,
+    "risk_score": 0.76,
+    "vpn": false
+  },
+  "D-5120": {
+    "device_id": "D-5120",
+    "emulator": false,
+    "first_seen_ts": "2024-09-08T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5121": {
+    "device_id": "D-5121",
+    "emulator": true,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 2,
+    "risk_score": 0.64,
+    "vpn": false
+  },
+  "D-5122": {
+    "device_id": "D-5122",
+    "emulator": false,
+    "first_seen_ts": "2024-10-14T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5123": {
+    "device_id": "D-5123",
+    "emulator": true,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 4,
+    "risk_score": 0.76,
+    "vpn": false
+  },
+  "D-5124": {
+    "device_id": "D-5124",
+    "emulator": false,
+    "first_seen_ts": "2025-03-11T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5125": {
+    "device_id": "D-5125",
+    "emulator": false,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 5,
+    "risk_score": 0.76,
+    "vpn": false
+  },
+  "D-5126": {
+    "device_id": "D-5126",
+    "emulator": false,
+    "first_seen_ts": "2025-01-12T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.1,
+    "vpn": false
+  },
+  "D-5127": {
+    "device_id": "D-5127",
+    "emulator": true,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.6,
+    "vpn": false
+  },
+  "D-5128": {
+    "device_id": "D-5128",
+    "emulator": false,
+    "first_seen_ts": "2024-12-10T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5129": {
+    "device_id": "D-5129",
+    "emulator": true,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 3,
+    "risk_score": 0.8,
+    "vpn": false
+  },
+  "D-5130": {
+    "device_id": "D-5130",
+    "emulator": false,
+    "first_seen_ts": "2025-05-06T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.11,
+    "vpn": false
+  },
+  "D-5131": {
+    "device_id": "D-5131",
+    "emulator": true,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 4,
+    "risk_score": 0.7,
+    "vpn": false
+  },
+  "D-5132": {
+    "device_id": "D-5132",
+    "emulator": false,
+    "first_seen_ts": "2025-01-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.11,
+    "vpn": false
+  },
+  "D-5133": {
+    "device_id": "D-5133",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.77,
+    "vpn": false
+  },
+  "D-5134": {
+    "device_id": "D-5134",
+    "emulator": false,
+    "first_seen_ts": "2025-07-07T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5135": {
+    "device_id": "D-5135",
+    "emulator": true,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 2,
+    "risk_score": 0.8,
+    "vpn": false
+  },
+  "D-5136": {
+    "device_id": "D-5136",
+    "emulator": false,
+    "first_seen_ts": "2025-12-07T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5137": {
+    "device_id": "D-5137",
+    "emulator": false,
+    "first_seen_ts": "2025-08-14T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5138": {
+    "device_id": "D-5138",
+    "emulator": false,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.26,
+    "vpn": false
+  },
+  "D-5139": {
+    "device_id": "D-5139",
+    "emulator": false,
+    "first_seen_ts": "2024-12-26T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5140": {
+    "device_id": "D-5140",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.5,
+    "vpn": false
+  },
+  "D-5141": {
+    "device_id": "D-5141",
+    "emulator": false,
+    "first_seen_ts": "2024-10-26T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5142": {
+    "device_id": "D-5142",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.6,
+    "vpn": false
+  },
+  "D-5143": {
+    "device_id": "D-5143",
+    "emulator": false,
+    "first_seen_ts": "2024-10-13T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.04,
+    "vpn": false
+  },
+  "D-5144": {
+    "device_id": "D-5144",
+    "emulator": false,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.63,
+    "vpn": false
+  },
+  "D-5145": {
+    "device_id": "D-5145",
+    "emulator": false,
+    "first_seen_ts": "2025-02-12T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5146": {
+    "device_id": "D-5146",
+    "emulator": false,
+    "first_seen_ts": "2026-11-26T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.26,
+    "vpn": false
+  },
+  "D-5147": {
+    "device_id": "D-5147",
+    "emulator": false,
+    "first_seen_ts": "2025-09-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.2,
+    "vpn": false
+  },
+  "D-5148": {
+    "device_id": "D-5148",
+    "emulator": false,
+    "first_seen_ts": "2025-08-12T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5149": {
+    "device_id": "D-5149",
+    "emulator": false,
+    "first_seen_ts": "2025-01-14T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5150": {
+    "device_id": "D-5150",
+    "emulator": false,
+    "first_seen_ts": "2026-02-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.13,
+    "vpn": false
+  },
+  "D-5151": {
+    "device_id": "D-5151",
+    "emulator": false,
+    "first_seen_ts": "2025-08-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5152": {
+    "device_id": "D-5152",
+    "emulator": false,
+    "first_seen_ts": "2025-12-09T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5153": {
+    "device_id": "D-5153",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.36,
+    "vpn": false
+  },
+  "D-5154": {
+    "device_id": "D-5154",
+    "emulator": false,
+    "first_seen_ts": "2025-06-14T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5155": {
+    "device_id": "D-5155",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.39,
+    "vpn": false
+  },
+  "D-5156": {
+    "device_id": "D-5156",
+    "emulator": false,
+    "first_seen_ts": "2025-03-03T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.08,
+    "vpn": false
+  },
+  "D-5157": {
+    "device_id": "D-5157",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5158": {
+    "device_id": "D-5158",
+    "emulator": false,
+    "first_seen_ts": "2025-09-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5159": {
+    "device_id": "D-5159",
+    "emulator": false,
+    "first_seen_ts": "2026-11-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.37,
+    "vpn": false
+  },
+  "D-5160": {
+    "device_id": "D-5160",
+    "emulator": false,
+    "first_seen_ts": "2024-09-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.08,
+    "vpn": false
+  },
+  "D-5161": {
+    "device_id": "D-5161",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5162": {
+    "device_id": "D-5162",
+    "emulator": false,
+    "first_seen_ts": "2025-10-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5163": {
+    "device_id": "D-5163",
+    "emulator": false,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.38,
+    "vpn": false
+  },
+  "D-5164": {
+    "device_id": "D-5164",
+    "emulator": false,
+    "first_seen_ts": "2025-12-06T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.08,
+    "vpn": false
+  },
+  "D-5165": {
+    "device_id": "D-5165",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.21,
+    "vpn": false
+  },
+  "D-5166": {
+    "device_id": "D-5166",
+    "emulator": false,
+    "first_seen_ts": "2025-10-10T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.2,
+    "vpn": false
+  },
+  "D-5167": {
+    "device_id": "D-5167",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.32,
+    "vpn": false
+  },
+  "D-5168": {
+    "device_id": "D-5168",
+    "emulator": false,
+    "first_seen_ts": "2025-09-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5169": {
+    "device_id": "D-5169",
+    "emulator": false,
+    "first_seen_ts": "2026-01-25T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5170": {
+    "device_id": "D-5170",
+    "emulator": false,
+    "first_seen_ts": "2024-10-26T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5171": {
+    "device_id": "D-5171",
+    "emulator": false,
+    "first_seen_ts": "2024-11-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.13,
+    "vpn": false
+  },
+  "D-5172": {
+    "device_id": "D-5172",
+    "emulator": false,
+    "first_seen_ts": "2026-02-12T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5173": {
+    "device_id": "D-5173",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.24,
+    "vpn": false
+  },
+  "D-5174": {
+    "device_id": "D-5174",
+    "emulator": false,
+    "first_seen_ts": "2024-10-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5175": {
+    "device_id": "D-5175",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.34,
+    "vpn": false
+  },
+  "D-5176": {
+    "device_id": "D-5176",
+    "emulator": false,
+    "first_seen_ts": "2024-10-09T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5177": {
+    "device_id": "D-5177",
+    "emulator": false,
+    "first_seen_ts": "2026-11-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.2,
+    "vpn": false
+  },
+  "D-5178": {
+    "device_id": "D-5178",
+    "emulator": false,
+    "first_seen_ts": "2025-06-06T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.13,
+    "vpn": false
+  },
+  "D-5179": {
+    "device_id": "D-5179",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.25,
+    "vpn": false
+  },
+  "D-5180": {
+    "device_id": "D-5180",
+    "emulator": false,
+    "first_seen_ts": "2025-10-23T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.12,
+    "vpn": false
+  },
+  "D-5181": {
+    "device_id": "D-5181",
+    "emulator": false,
+    "first_seen_ts": "2025-04-15T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.05,
+    "vpn": false
+  },
+  "D-5182": {
+    "device_id": "D-5182",
+    "emulator": false,
+    "first_seen_ts": "2026-11-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.35,
+    "vpn": false
+  },
+  "D-5183": {
+    "device_id": "D-5183",
+    "emulator": false,
+    "first_seen_ts": "2024-11-09T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5184": {
+    "device_id": "D-5184",
+    "emulator": false,
+    "first_seen_ts": "2024-06-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.09,
+    "vpn": false
+  },
+  "D-5185": {
+    "device_id": "D-5185",
+    "emulator": false,
+    "first_seen_ts": "2025-10-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5186": {
+    "device_id": "D-5186",
+    "emulator": false,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5187": {
+    "device_id": "D-5187",
+    "emulator": false,
+    "first_seen_ts": "2025-05-05T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5188": {
+    "device_id": "D-5188",
+    "emulator": false,
+    "first_seen_ts": "2026-03-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5189": {
+    "device_id": "D-5189",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.29,
+    "vpn": false
+  },
+  "D-5190": {
+    "device_id": "D-5190",
+    "emulator": false,
+    "first_seen_ts": "2025-06-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5191": {
+    "device_id": "D-5191",
+    "emulator": false,
+    "first_seen_ts": "2025-07-17T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5192": {
+    "device_id": "D-5192",
+    "emulator": false,
+    "first_seen_ts": "2024-12-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5193": {
+    "device_id": "D-5193",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.25,
+    "vpn": false
+  },
+  "D-5194": {
+    "device_id": "D-5194",
+    "emulator": false,
+    "first_seen_ts": "2024-07-31T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.05,
+    "vpn": false
+  },
+  "D-5195": {
+    "device_id": "D-5195",
+    "emulator": false,
+    "first_seen_ts": "2026-11-29T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.39,
+    "vpn": false
+  },
+  "D-5196": {
+    "device_id": "D-5196",
+    "emulator": false,
+    "first_seen_ts": "2026-04-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.1,
+    "vpn": false
+  },
+  "D-5197": {
+    "device_id": "D-5197",
+    "emulator": false,
+    "first_seen_ts": "2026-03-12T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.06,
+    "vpn": false
+  },
+  "D-5198": {
+    "device_id": "D-5198",
+    "emulator": false,
+    "first_seen_ts": "2026-11-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.25,
+    "vpn": false
+  },
+  "D-5199": {
+    "device_id": "D-5199",
+    "emulator": false,
+    "first_seen_ts": "2025-08-25T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.05,
+    "vpn": false
+  },
+  "D-5200": {
+    "device_id": "D-5200",
+    "emulator": false,
+    "first_seen_ts": "2026-11-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.36,
+    "vpn": false
+  },
+  "D-5201": {
+    "device_id": "D-5201",
+    "emulator": false,
+    "first_seen_ts": "2025-07-16T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5202": {
+    "device_id": "D-5202",
+    "emulator": false,
+    "first_seen_ts": "2024-12-30T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.18,
+    "vpn": false
+  },
+  "D-5203": {
+    "device_id": "D-5203",
+    "emulator": false,
+    "first_seen_ts": "2026-05-06T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.09,
+    "vpn": false
+  },
+  "D-5204": {
+    "device_id": "D-5204",
+    "emulator": false,
+    "first_seen_ts": "2025-02-09T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.15,
+    "vpn": false
+  },
+  "D-5205": {
+    "device_id": "D-5205",
+    "emulator": false,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5206": {
+    "device_id": "D-5206",
+    "emulator": false,
+    "first_seen_ts": "2024-11-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5207": {
+    "device_id": "D-5207",
+    "emulator": false,
+    "first_seen_ts": "2024-07-02T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.08,
+    "vpn": false
+  },
+  "D-5208": {
+    "device_id": "D-5208",
+    "emulator": false,
+    "first_seen_ts": "2024-08-10T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.1,
+    "vpn": false
+  },
+  "D-5209": {
+    "device_id": "D-5209",
+    "emulator": false,
+    "first_seen_ts": "2025-12-21T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.03,
+    "vpn": false
+  },
+  "D-5210": {
+    "device_id": "D-5210",
+    "emulator": false,
+    "first_seen_ts": "2025-10-27T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.05,
+    "vpn": false
+  },
+  "D-5211": {
+    "device_id": "D-5211",
+    "emulator": false,
+    "first_seen_ts": "2025-02-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.16,
+    "vpn": false
+  },
+  "D-5212": {
+    "device_id": "D-5212",
+    "emulator": true,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "NG",
+    "linked_customer_count": 5,
+    "risk_score": 0.8,
+    "vpn": false
+  },
+  "D-5213": {
+    "device_id": "D-5213",
+    "emulator": false,
+    "first_seen_ts": "2025-10-08T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5214": {
+    "device_id": "D-5214",
+    "emulator": true,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "NG",
+    "linked_customer_count": 5,
+    "risk_score": 0.8,
+    "vpn": false
+  },
+  "D-5215": {
+    "device_id": "D-5215",
+    "emulator": false,
+    "first_seen_ts": "2025-02-15T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.07,
+    "vpn": false
+  },
+  "D-5216": {
+    "device_id": "D-5216",
+    "emulator": false,
+    "first_seen_ts": "2024-08-28T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.17,
+    "vpn": false
+  },
+  "D-5217": {
+    "device_id": "D-5217",
+    "emulator": false,
+    "first_seen_ts": "2025-09-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.15,
+    "vpn": false
+  },
+  "D-5218": {
+    "device_id": "D-5218",
+    "emulator": false,
+    "first_seen_ts": "2025-12-12T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.14,
+    "vpn": false
+  },
+  "D-5219": {
+    "device_id": "D-5219",
+    "emulator": true,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "NG",
+    "linked_customer_count": 5,
+    "risk_score": 0.8,
+    "vpn": false
+  },
+  "D-5220": {
+    "device_id": "D-5220",
+    "emulator": false,
+    "first_seen_ts": "2025-09-24T12:00:00Z",
+    "ip_country": "US",
+    "linked_customer_count": 1,
+    "risk_score": 0.19,
+    "vpn": false
+  },
+  "D-5221": {
+    "device_id": "D-5221",
+    "emulator": true,
+    "first_seen_ts": "2026-12-01T12:00:00Z",
+    "ip_country": "NG",
+    "linked_customer_count": 5,
+    "risk_score": 0.8,
+    "vpn": false
+  }
+}

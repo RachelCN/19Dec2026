@@ -1,0 +1,11 @@
+{
+  "active": "v2",
+  "gate": {
+    "max_accuracy_drop": 0.03,
+    "max_fn_rate_increase": 0.02,
+    "max_p95_modeled_s": 60
+  },
+  "history": [],
+  "overrides": {},
+  "previous": "v1"
+}

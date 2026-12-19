@@ -1,0 +1,92 @@
+[
+  {
+    "archetype": "ato_fraud",
+    "outcome": "decline",
+    "precedent_id": "PR-001",
+    "text": "Account takeover pattern: new emulated device shared across several customers, high risk gift card merchant, amount many times the customer baseline, foreign location. Outcome: decline."
+  },
+  {
+    "archetype": "ato_fraud",
+    "outcome": "decline",
+    "precedent_id": "PR-002",
+    "text": "New device with high device risk score and high risk merchant, large amount versus baseline. Outcome: decline."
+  },
+  {
+    "archetype": "ato_subtle",
+    "outcome": "decline",
+    "precedent_id": "PR-003",
+    "text": "Large amount at a moderately risky marketplace merchant from the customer's usual device. Outcome: decline after callback denied purchase."
+  },
+  {
+    "archetype": "card_testing",
+    "outcome": "decline",
+    "precedent_id": "PR-004",
+    "text": "Burst of several tiny transactions within an hour at a high risk gift card merchant. Card testing. Outcome: decline."
+  },
+  {
+    "archetype": "card_testing",
+    "outcome": "decline",
+    "precedent_id": "PR-005",
+    "text": "Repeated small crypto merchant charges minutes apart from a new device. Outcome: decline."
+  },
+  {
+    "archetype": "impossible_travel",
+    "outcome": "decline",
+    "precedent_id": "PR-006",
+    "text": "Card-present transaction thousands of kilometres from the previous transaction a couple of hours earlier. Impossible travel. Outcome: decline."
+  },
+  {
+    "archetype": "impossible_travel",
+    "outcome": "decline",
+    "precedent_id": "PR-007",
+    "text": "Overseas card-present purchase shortly after a home-city purchase, same device. Outcome: decline."
+  },
+  {
+    "archetype": "legit_routine",
+    "outcome": "approve",
+    "precedent_id": "PR-008",
+    "text": "Purchase near customer baseline at a merchant the customer has used before from a known device. Outcome: approve."
+  },
+  {
+    "archetype": "legit_routine",
+    "outcome": "approve",
+    "precedent_id": "PR-009",
+    "text": "Slightly raised amount at a familiar merchant, known device, low merchant risk. Outcome: approve."
+  },
+  {
+    "archetype": "legit_travel",
+    "outcome": "approve",
+    "precedent_id": "PR-010",
+    "text": "Foreign transaction where the customer had earlier transactions in the same country in preceding days, known device. Outcome: approve."
+  },
+  {
+    "archetype": "legit_big",
+    "outcome": "approve",
+    "precedent_id": "PR-011",
+    "text": "Large one-off purchase at a low risk electronics or travel merchant from the customer's usual device. Outcome: approve."
+  },
+  {
+    "archetype": "ambiguous",
+    "outcome": "escalate",
+    "precedent_id": "PR-012",
+    "text": "New device with a low device risk score, moderately larger amount, mid risk merchant, signals conflict. Outcome: escalate."
+  },
+  {
+    "archetype": "ambiguous",
+    "outcome": "escalate",
+    "precedent_id": "PR-013",
+    "text": "Usual device but unfamiliar high risk merchant and elevated amount. Outcome: escalate."
+  },
+  {
+    "archetype": "ambiguous",
+    "outcome": "escalate",
+    "precedent_id": "PR-014",
+    "text": "Prior confirmed fraud on the customer plus a moderate transaction at a mid risk merchant. Outcome: escalate."
+  },
+  {
+    "archetype": "ambiguous",
+    "outcome": "escalate",
+    "precedent_id": "PR-015",
+    "text": "Very large amount, usual device, foreign country with no earlier history there. Outcome: escalate."
+  }
+]
